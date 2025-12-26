@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectForge - Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ВАЖНО: Весь CSS будет в отдельном файле style.css */
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo"><i class="fas fa-hammer"></i><span>ProjectForge</span></div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-home"></i><span>Главная</span></a></li>
+                    <li><a href="#"><i class="fas fa-folder"></i><span>Мои проекты</span></a></li>
+                    <li><a href="#"><i class="fas fa-star"></i><span>Избранное</span></a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i><span>Календарь</span></a></li>
+                    <li><a href="#"><i class="fas fa-tasks"></i><span>Задачи</span></a></li>
+                    <li><a href="#"><i class="fas fa-users"></i><span>Команда</span></a></li>
+                    <li><a href="#"><i class="fas fa-file"></i><span>Файлы</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn-create-project" id="createProjectBtn">
+                    <i class="fas fa-plus-circle"></i><span>Создать проект</span>
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-left">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Поиск проектов, задач, файлов... (Нажмите /)" id="globalSearch">
+                        <span class="search-shortcut">/</span>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="header-icon" id="notificationsBtn">
+                        <i class="fas fa-bell"></i><span class="badge">3</span>
+                    </button>
+                    <div class="user-avatar">
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Smith&background=2A5BDD&color=fff" alt="Алексей Смирнов">
+                            <span>Алексей Смирнов</span><i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard">
+                <div class="dashboard-header">
+                    <h1>Доброе утро, Алексей!</h1>
+                    <p class="subtitle">Вот что происходит с вашими проектами сегодня</p>
+                </div>
+                
+                <section class="dashboard-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-bullseye"></i> Мой фокус на неделе</h2>
+                        <a href="#" class="view-all">Все задачи</a>
+                    </div>
+                    <div class="focus-cards">
+                        <div class="focus-card priority-high">
+                            <h4 class="task-title">Создание дизайн-концепции главной страницы</h4>
+                            <p class="task-project">Веб-сайт для клиента X</p>
+                            <div class="task-meta">
+                                <span class="task-due"><i class="fas fa-calendar-alt"></i> 12 июля</span>
+                                <div class="task-assignee">
+                                    <img src="https://ui-avatars.com/api/?name=Maria+Ivanova&background=8E44AD&color=fff" alt="Мария Иванова">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="focus-card priority-high">
+                            <h4 class="task-title">Разработка архитектуры базы данных</h4>
+                            <p class="task-project">Веб-сайт для клиента X</p>
+                            <div class="task-meta">
+                                <span class="task-due"><i class="fas fa-calendar-alt"></i> 14 июля</span>
+                                <div class="task-assignee">
+                                    <img src="https://ui-avatars.com/api/?name=Alex+Smith&background=2A5BDD&color=fff" alt="Алексей Смирнов">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="focus-card priority-medium">
+                            <h4 class="task-title">Подготовка презентации для инвесторов</h4>
+                            <p class="task-project">Стартап MobileApp</p>
+                            <div class="task-meta">
+                                <span class="task-due"><i class="fas fa-calendar-alt"></i> 10 июля</span>
+                                <div class="task-assignee">
+                                    <img src="https://ui-avatars.com/api/?name=Ivan+Petrov&background=27AE60&color=fff" alt="Иван Петров">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <div class="dashboard-grid">
+                    <section class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-history"></i> Активность в проектах</h2>
+                            <a href="#" class="view-all">Вся активность</a>
+                        </div>
+                        <div class="activity-feed">
+                            <div class="activity-item">
+                                <div class="activity-icon"><i class="fas fa-tasks"></i></div>
+                                <div class="activity-content">
+                                    <h4>Задача обновлена</h4>
+                                    <p>Мария обновила статус задачи "Дизайн главной страницы"</p>
+                                    <span class="activity-time">10 минут назад • Веб-сайт для клиента X</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon"><i class="fas fa-comment"></i></div>
+                                <div class="activity-content">
+                                    <h4>Новый комментарий</h4>
+                                    <p>Иван прокомментировал задачу "Архитектура БД"</p>
+                                    <span class="activity-time">45 минут назад • Веб-сайт для клиента X</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section class="dashboard-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-star"></i> Быстрый доступ</h2>
+                            <a href="#" class="view-all">Все проекты</a>
+                        </div>
+                        <div class="quick-access-grid">
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-briefcase"></i></div>
+                                <h4>Веб-сайт для клиента X</h4>
+                                <p>65% завершено • 12 задач</p>
+                            </div>
+                            <div class="project-card">
+                                <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+                                <h4>Стартап MobileApp</h4>
+                                <p>30% завершено • 8 задач</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                
+                <section class="dashboard-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-chart-line"></i> Статистика продуктивности</h2>
+                        <div class="time-filter">
+                            <button class="time-filter-btn active">Неделя</button>
+                            <button class="time-filter-btn">Месяц</button>
+                            <button class="time-filter-btn">Квартал</button>
+                        </div>
+                    </div>
+                    <div class="stats-container">
+                        <div class="stats-chart">
+                            <div class="chart-placeholder">
+                                <div class="chart-bar" style="height: 80%;" data-day="Пн" data-value="8"></div>
+                                <div class="chart-bar" style="height: 65%;" data-day="Вт" data-value="6.5"></div>
+                                <div class="chart-bar" style="height: 90%;" data-day="Ср" data-value="9"></div>
+                                <div class="chart-bar" style="height: 75%;" data-day="Чт" data-value="7.5"></div>
+                                <div class="chart-bar" style="height: 85%;" data-day="Пт" data-value="8.5"></div>
+                            </div>
+                        </div>
+                        <div class="stats-info">
+                            <div class="stat-item"><div class="stat-value">24</div><div class="stat-label">Выполненные задачи</div></div>
+                            <div class="stat-item"><div class="stat-value">18.5</div><div class="stat-label">Часов работы</div></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Создание проекта</h2>
+                <button class="modal-close" id="closeModalBtn">×</button>
+            </div>
+            <div class="modal-body">
+                <h3>Название проекта</h3>
+                <input type="text" placeholder="Введите название" id="projectName">
+                <h3>Описание</h3>
+                <textarea placeholder="Опишите проект" id="projectDesc"></textarea>
+                <button class="btn-primary" id="createProjectBtnFinal">Создать проект</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
